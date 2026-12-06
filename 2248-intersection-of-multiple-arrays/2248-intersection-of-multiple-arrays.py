@@ -1,19 +1,36 @@
 class Solution:
     def intersection(self, nums: list[list[int]]) -> list[int]:
-        temp=[]
-        n=len(nums)
+        # temp=[]
+        # n=len(nums)
+        # result=[]
+
+
+        # for arr in nums:
+        #     temp.extend(arr)
+
+        # count=Counter(temp)
+
+        # for num,count in count.items():
+        #     if count==n:
+        #         result.append(num)
+
+       
+
+        # return sorted(result)        
+
+
         result=[]
 
-
         for arr in nums:
-            temp.extend(arr)
+            result.append(set(arr))
 
-        count=Counter(temp)
+        duplicate=result[0]
 
-        for num,count in count.items():
-            if count==n:
-                result.append(num)
+        for arr_set in result:
+   
+            duplicate=duplicate & arr_set
 
-        print(result)        
+        return sorted(duplicate)    
+                
 
-        return sorted(result)        
+        
