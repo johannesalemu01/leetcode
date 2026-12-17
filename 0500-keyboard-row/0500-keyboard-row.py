@@ -1,0 +1,22 @@
+class Solution:
+    def findWords(self, words: list[str]) -> list[str]:
+
+        row1 = set("qwertyuiop")
+        row2 = set("asdfghjkl")
+        row3 = set("zxcvbnm")
+
+        result=[]
+        
+        is_inrow=False
+        for word in words:
+            letters = set(word.lower())
+            if letters.issubset(row1) or letters.issubset(row2) or letters.issubset(row3):
+                result.append(word)
+        return result
+
+
+
+
+            
+
+        
