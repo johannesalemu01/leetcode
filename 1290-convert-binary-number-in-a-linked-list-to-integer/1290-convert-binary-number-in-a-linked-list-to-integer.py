@@ -11,7 +11,7 @@ class Solution:
             while cur:
                 list_val.append(cur.val)
                 cur=cur.next
-            reverse_list=reversed(list(list_val))
+            reverse_list=reversed(list_val)
             for i,num in enumerate(reverse_list):
 
                 total+=num*pow(2,i)
