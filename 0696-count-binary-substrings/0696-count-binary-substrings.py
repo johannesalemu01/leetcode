@@ -17,15 +17,3 @@ class Solution:
 
         return total        
 
-
-
-                
-
-                    
-
-
-
-
-        # 00110011
-
-        # 0110
